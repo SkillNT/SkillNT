@@ -25,7 +25,7 @@ Lately, I've been building a food ordering app for my thesis with a highlighted 
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,figma,laravel,expressjs,nodejs,mongodb,mysql,docker,git,aws&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,figma,laravel,bootstrap,redis,postman,expressjs,nodejs,mongodb,mysql,docker,git,aws&theme=dark" alt="Tech stack" />
 </p>
 
 > Edit the icon list above. Browse names at https://skillicons.dev
